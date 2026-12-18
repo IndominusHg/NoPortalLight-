@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "no_portal_light",
+  "version": "${version}",
+  "name": "No Portal Light",
+  "description": "Selected Overworld portals remove block light and allow natural hostile monster spawning only in the air block directly above selected portals; portal-spawned zombified piglins are suppressed, per-portal colors are configurable, and bats are blocked from Y=-64 through Y=-57 in the Overworld.",
+  "authors": [
+    "NoPortalLight"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "nl.noportallight.NoPortalLight"
+    ],
+    "client": [
+      "nl.noportallight.client.NoPortalLightClient"
+    ],
+    "modmenu": [
+      "nl.noportallight.client.NoPortalLightModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "no_portal_light.mixins.json"
+  ]
+}
