@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "no_portal_light:item/portal_staff"
+  }
+}
